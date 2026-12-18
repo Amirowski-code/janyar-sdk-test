@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>آزمون اتصال جان‌یار به ایتا</title>
+  <script defer src="https://developer.eitaa.com/eitaa-web-app.js"></script>
+  <style>
+    :root { color-scheme: light; font-family: Tahoma, sans-serif; background: #f1f7f5; color: #153449; }
+    main { max-width: 35rem; margin: 3rem auto; padding: 1.5rem; border-radius: 1rem; background: white; }
+    h1 { font-size: 1.35rem; }
+    p { line-height: 1.9; }
+    button { min-height: 44px; padding: .5rem 1rem; border: 0; border-radius: .5rem; background: #087067; color: white; font: inherit; cursor: pointer; }
+    button:focus-visible { outline: 3px solid #153449; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>آزمون اتصال جان‌یار به ایتا</h1>
+    <p id="status" role="status">در حال بررسی SDK ایتا…</p>
+    <p id="sdk-info" hidden></p>
+    <section id="home">
+      <button id="open" type="button">باز کردن صفحهٔ داخلی آزمایشی</button>
+      <button id="authenticate" type="button" hidden>آزمون اعتبار ورود</button>
+      <p id="auth-status" role="status" hidden></p>
+    </section>
+    <section id="details" hidden>
+      <p>با دکمهٔ بازگشت ایتا یا دکمهٔ زیر به صفحهٔ اصلی برگردید.</p>
+      <button id="back" type="button">بازگشت</button>
+    </section>
+    <noscript>برای اجرای این آزمون، جاوااسکریپت باید فعال باشد.</noscript>
+  </main>
+  <script type="module" src="./probe.js"></script>
+</body>
+</html>
